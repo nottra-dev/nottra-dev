@@ -49,16 +49,12 @@ The second problem is subtler and it is the one that wastes weeks: **most of the
 - **Autopilot** — one click runs research, scoring, margins, catalogue save, ad package, publishing queue and landing page in sequence, and reports the exact reason when a step fails (missing credentials, absent table, AI unreachable) instead of inventing content.
 - **Publishing** — TikTok, YouTube Shorts, Instagram Reels and Facebook Page, individually or with *publish all*, using each platform's official API.
 - **Operations** — catalogue, suppliers, orders with an explicit fulfilment step, price and stock monitor, contact form with honeypot and a 5-per-minute rate limit (saved in Supabase, optional SendGrid notification with Reply-To), and a diagnostics page with a 0–100 readiness score that checks the six schema tables on every run.
-- **Launch kit** — a 44-second launch film, an 18-second vertical teaser, eight 1920×1080 screenshots, a poster, social copy and a press kit, all watermarked and paired with original music.
 
 ## 5. Screenshots and video
 
 The GIF above is the live application. Everything else that shows the product is public:
 
-- **Live app:** [axsends.vercel.app](https://axsends.vercel.app) · [dashboard](https://axsends.vercel.app/app) · [launch page](https://axsends.vercel.app/launch) · [English presentation](https://axsends.vercel.app/en)
-- **Launch film (1920×1080, 44 s):** [axsends-launch-16x9.mp4](https://github.com/nottra-dev/axsends/blob/main/assets/launch/video/axsends-launch-16x9.mp4)
-- **Vertical teaser (1080×1920, 18 s):** [axsends-teaser-9x16.mp4](https://github.com/nottra-dev/axsends/blob/main/assets/launch/video/axsends-teaser-9x16.mp4)
-- **Eight real screenshots:** [contact sheet](https://github.com/nottra-dev/axsends/blob/main/assets/launch/contact-sheet.png)
+- **Live app:** [axsends.vercel.app](https://axsends.vercel.app) · [dashboard](https://axsends.vercel.app/app) · [English presentation](https://axsends.vercel.app/en)
 
 Without keys the live instance opens with empty sections by design — this is the "no simulation" rule visible from the outside, not a broken deploy.
 
