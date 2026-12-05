@@ -6,7 +6,7 @@
 
 <p align="center">
   Portfolio indipendente · siti web, web app e progetti open source<br>
-  <a href="https://nottra.is-a.dev/">Sito</a> · <a href="https://nottra.is-a.dev/progetti/">Progetti</a>
+  <a href="https://nottra.netlify.app/">Sito</a> · <a href="https://nottra.netlify.app/progetti/">Progetti</a>
 </p>
 
 Costruisco siti web, web app e strumenti self-hosted. Ogni progetto ha un case study con problema, approccio, risultato e limiti. Le collaborazioni si concordano caso per caso; il contatto passa dal modulo del sito.
@@ -27,4 +27,4 @@ React · Next.js · TypeScript · Node.js · Python · FastAPI · Prisma · SQLi
 
 ## Contatti
 
-Le richieste passano dal modulo su **[nottra.is-a.dev](https://nottra.is-a.dev/#contact)**. Nessuna email o numero di telefono pubblicato.
+Le richieste passano dal modulo su **[nottra.is-a.dev](https://nottra.netlify.app/#contact)**. Nessuna email o numero di telefono pubblicato.
