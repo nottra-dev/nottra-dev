@@ -2,10 +2,10 @@
 
 **A self-hosted dropshipping workspace: product research, AI copy, video ads with burned-in subtitles, generated landing pages, and publishing to TikTok, Instagram, Facebook and YouTube — with your own keys and no subscription.**
 
-`Next.js 14` · `TypeScript` · `Tailwind` · `Supabase` · `MIT` — [Code](https://github.com/nottra-dev/axsends) · [Live](https://axsends.vercel.app) · [Launch kit](https://axsends.vercel.app/launch) · [← Back to profile](../README.md)
+`Next.js 14` · `TypeScript` · `Tailwind` · `Supabase` · `MIT` — [Code](https://github.com/nottra-dev/axsends) · [Live](https://axsends.vercel.app) · [← Back to profile](../README.md)
 
 <p align="center">
-  <img src="../assets/demo-Nottrad.gif" alt="axsends live: the research, content and publishing modules" width="100%">
+  <img src="../assets/demo-axsends.gif" alt="axsends live: the research, content and publishing modules" width="100%">
 </p>
 
 <sub>Recorded from the live application at axsends.vercel.app, 21 November 2026. Not a mockup.</sub>
