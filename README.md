@@ -69,3 +69,7 @@ client-side framework, and a Netlify deploy that stays free.
 ---
 
 <sub>Nottra · independent studio · open-source projects are MIT unless the repository says otherwise.</sub>
+
+---
+
+Built by [Nottra](https://nottra.netlify.app) — self-hosted web apps and small AI tools, open source.
